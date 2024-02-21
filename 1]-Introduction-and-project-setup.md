@@ -4,6 +4,7 @@
 - Goal: Provide conveniences to user to detect the human beings using camera preview without internet with text to speech narration.
 
 **A] Project Setup:**
+
 1] Tools and hardware/ software requirements:
 ```
 - Android studio with emulator and SDK kit installation
